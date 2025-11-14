@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useForm } from 'react-hook-form';
-
+// On ContactFormRHF()
 export default function ContactFormRHF() {
     const [status, setStatus] = useState('idle');
     const [error, setError]   = useState('');
@@ -15,7 +15,7 @@ export default function ContactFormRHF() {
         defaultValues: { name: '', email: '', message: '' },
         mode: 'onSubmit',
     });
-
+// On Valid()
     async function onValid(data) {
         setStatus('loading'); setError('');
 
